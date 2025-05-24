@@ -14,7 +14,7 @@ Where:
 
 ## Requirements
 
-To enable combustibility there are certain things the world needs to be provided with before it can be used:
+To enable customization there are certain things the world needs to be provided with before it can be used:
 * Mesh Definition
 * Block Definition
 
