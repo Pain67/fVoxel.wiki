@@ -36,7 +36,7 @@ struct fVector3ui;
 ```c++
 struct fProcMesh;
 ```
-This type used in mesh generation. It consists of 3 "std::vector" : Vertecies, Normals and UVs. Vertecies stored / Generated in groups of 3 (resulting that triangle count will be Vertecies.size() * 3). This is the type that will be returned from GenerateChunkMesh().
+This type used in mesh generation. It consists of 3 "std::vector" : Vertecies, Normals and UVs. Vertecies stored / Generated in groups of 3 (resulting that triangle count will be Vertecies.size() / 3). This is the type that will be returned from GenerateChunkMesh().
 
 
 **Voxel Types**
