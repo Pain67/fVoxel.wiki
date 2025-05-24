@@ -47,6 +47,6 @@ struct fVoxelLocalPos;
 struct fVoxelGlobalPos;
 ```
 
-* fVoxelBlock - Stores information about a single Voxel. Currently only UID, Displayname, Texture and Flags stored but none are used by fVoxel.
+* fVoxelBlock - Stores information about a single Voxel. Currently only UID, Displayname, Texture and Flags stored but only 'Texture' used internally for mesh generation.
 * fVoxelLocalPos - Stores the Local position of a Voxel (compared to its chunk) - Chunk X,Y and Voxel X,Y,Z
 * fVoxelGlobalPos - Stores the Global Position of a Voxel - X,Y,Z 
